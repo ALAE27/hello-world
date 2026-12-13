@@ -2,9 +2,9 @@
 My first GitHub repository
 
 **Name:** ALAE BELABYAD  
-**Student No.:** 2311604317  
+**Student No:** 2311604317  
 **Class:** 23lq 计  
-**University:** Hubei University of Technology
+
 
 ## Project Description
 This is my first GitHub repository created during my Git and GitHub graduation internship.
