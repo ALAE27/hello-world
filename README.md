@@ -1,7 +1,7 @@
 # hello-world
 My first GitHub repository
 
-**Name:** ALAE BELABYAD  
+**Name:** ALAE BELABYAD 嘉宁 
 **Student No:** 2311604317  
 **Class:** 23lq 计  
 
