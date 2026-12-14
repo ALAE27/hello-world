@@ -1,15 +1,26 @@
-# hello-world
-My first GitHub repository
+# Hello World Project - Git Internship Demonstration
 
-**Name:** ALAE BELABYAD 嘉宁 
-**Student No:** 2311604317  
-**Class:** 23lq 计  
+## Project Metadata
 
+| Attribute | Value |
+| :--- | :--- |
+| **Author** | ALAE BELABYAD 嘉宁 |
+| **Student No.** | 2311604317 |
+| **Class** | 23lq 计 |
+| **University** | Hubei University of Technology |
+| **Internship Period** | Nov 16 – Dec 17, 2026 |
+| **GitHub Guides Used** | Mastering Markdown, Documenting Projects |
 
-## Project Description
-This is my first GitHub repository created during my Git and GitHub graduation internship.
+## 🚀 Features
 
-### Learning Objectives
-- Understand GitHub Flow
-- Master the Pull Request workflow
-- Apply Markdown formatting for clear documentation
+- [x] GitHub Flow implementation
+- [x] Professional documentation
+- [x] Issue tracking system
+- [x] Forking & cross-repository Pull Request
+- [ ] Automated CI/CD pipeline
+
+## 📦 Installation
+
+```bash
+git clone [https://github.com/ALAE27/hello-world.git](https://github.com/ALAE27/hello-world.git)
+cd hello-world
